@@ -1,0 +1,24 @@
+{
+  "rubrics": [
+    {
+      "title": "Бизнес",
+      "link": "https://www.vedomosti.ru/rss/rubric/business.xml"
+    },
+    {
+      "title": "Стиль жизни",
+      "link": "https://www.vedomosti.ru/rss/rubric/lifestyle.xml"
+    },
+    {
+      "title": "Финансы",
+      "link": "https://www.vedomosti.ru/rss/rubric/finance.xml"
+    },
+    {
+      "title": "Политика",
+      "link": "https://www.vedomosti.ru/rss/rubric/politics.xml"
+    },
+    {
+      "title": "Технологии",
+      "link": "https://www.vedomosti.ru/rss/rubric/technology.xml"
+    }
+  ]
+}
